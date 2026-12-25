@@ -62,6 +62,28 @@ a local web page that you can open on your phone or computer. You fill in all
 your information there instead of trying to type everything with a remote and an
 on-screen keyboard.
 
+## Devices
+
+### Boxes
+
+| Device | RAM / Storage | Network | Dolby Vision | Price |
+| ------ | ------------- | ------- | ------------ | ----- |
+| [Onn 4K Pro (2026)](https://www.walmart.com/ip/4K-PRO-STREAMING/18382213962) | 3GB / 32GB | Wi-Fi 6, Ethernet | Yes | $59.98 |
+| [Homatics Box R 4K Plus](https://www.homatics.com/products/box-r-4k-plus) | 4GB / 32GB | Wi-Fi 6, Gigabit Ethernet | Yes | $149.99 |
+
+### Sticks and Dongles
+
+| Device | RAM / Storage | Network | Dolby Vision | Price |
+| ------ | ------------- | ------- | ------------ | ----- |
+| [Onn 4K TV Stick (2026)](https://www.walmart.com/ip/onn-4K-Streaming-Device-Google-TV-Gemini-NEW-2026-Model-Fast-Streaming-Ultra-HD-8GB-Storage-2GB-RAM-Remote-Voice-Control-U-S-Compatible/18355665352) | 2GB / 8GB | Wi-Fi 5 | Not listed | Check link |
+| [Homatics Dongle G 4K](https://www.homatics.com/pages/homatics-dongle-g-4k) | 2GB / 8GB or 32GB | Ethernet, Wi-Fi not listed | Not listed | Not listed |
+
+**Best value:** the Onn 4K Pro. It has more memory and storage than the
+sticks, plus built-in Ethernet, at a much lower price than the Homatics box.
+
+*Specs come from the product pages. Prices were checked in late 2026 and may
+change.*
+
 
 ## Latest budget setup
 [Onn 4k Tv Stick](https://www.walmart.com/ip/onn-4K-Streaming-Device-Google-TV-Gemini-NEW-2026-Model-Fast-Streaming-Ultra-HD-8GB-Storage-2GB-RAM-Remote-Voice-Control-U-S-Compatible/18355665352) - $49.98
