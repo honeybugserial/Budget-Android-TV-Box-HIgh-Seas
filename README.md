@@ -78,9 +78,6 @@ on-screen keyboard.
 | [Onn 4K TV Stick (2026)](https://www.walmart.com/ip/onn-4K-Streaming-Device-Google-TV-Gemini-NEW-2026-Model-Fast-Streaming-Ultra-HD-8GB-Storage-2GB-RAM-Remote-Voice-Control-U-S-Compatible/18355665352) | 2GB / 8GB | Wi-Fi 5 | Not listed | Check link |
 | [Homatics Dongle G 4K](https://www.homatics.com/pages/homatics-dongle-g-4k) | 2GB / 8GB or 32GB | Ethernet, Wi-Fi not listed | Not listed | Not listed |
 
-**Best value:** the Onn 4K Pro. It has more memory and storage than the
-sticks, plus built-in Ethernet, at a much lower price than the Homatics box.
-
 *Specs come from the product pages. Prices were checked in late 2026 and may
 change.*
 
