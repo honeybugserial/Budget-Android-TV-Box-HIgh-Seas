@@ -144,4 +144,4 @@ Projectivy Launcher | Replacement home screen         | [FileCR](https://filecr.
 
 
 
-<script type="text/javascript" src="https://counter.websiteout.com/js/2/5/10/0"></script>
+[![Hits](https://hits.sh/github.com/honeybugserial/Budget-Android-TV-Box-HIgh-Seas.svg)](https://hits.sh/github.com/honeybugserial/Budget-Android-TV-Box-HIgh-Seas/)
