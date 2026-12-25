@@ -107,10 +107,9 @@ All in less than $100 for an android tv device with 3 months of service for both
 | SmartTube           | Alternative YouTube client      | [GitHub](https://github.com/yuliskov/smarttube)        |
 | TizenTube Cobalt    | Alternative YouTube client      | [GitHub](https://github.com/reisxd/TizenTubeCobalt)    |
 
-## Not Mod APK
+## Totally Not Mod APK
 
-| App                 | What it does                    | Links                                                  |
-| Projectivy Launcher | Replacement home screen         | [FileCR](https://filecr.com/android/projectivy-launcher/) |
+Projectivy Launcher | Replacement home screen         | [FileCR](https://filecr.com/android/projectivy-launcher/) |
 
 ## APK Tools
 
