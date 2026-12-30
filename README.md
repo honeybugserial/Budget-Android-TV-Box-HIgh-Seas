@@ -10,6 +10,34 @@
 
 ---
 
+TL;DR
+
+Do these things:
+
+You want to subscribe to duck media for a Silo share
+- https://shop.iduck.xyz
+
+Then you want to buy a subscription on TREX for live IPTV
+- https://www.zusott.com/pricing
+
+Install these apks:
+
+Silo
+https://siloserver.org/download
+
+IPVIO
+https://github.com/Emrodev/IPVIO-Stream
+
+Projectivy Launcher
+https://github.com/honeybugserial/Budget-Android-TV-Box-HIgh-Seas/tree/main#apks-and-other-links
+
+Good TV Apps
+https://github.com/honeybugserial/Budget-Android-TV-Box-HIgh-Seas/tree/main#apks-and-other-links
+
+You now have good medias to watch.
+
+---
+
 ## Silo: Duck Media
 
 Duck Media is still by far the best provider I've found for media server
