@@ -128,7 +128,7 @@ All in less than $100 for an android tv device with 3 months of service for both
 
 ## Totally Not Mod APKs or anything pirated.
 
-Projectivy Launcher [FileCR](https://filecr.com/android/projectivy-launcher/) |
+Projectivy Launcher [FileCR](https://filecr.com/android/projectivy-launcher/)
 
 Lots of TV Apps     [Github](https://github.com/Haiq6/LamBassV2N.github.io)
 
